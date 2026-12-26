@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a5262"/><stop offset="1" stop-color="#262b34"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#g)"/>
+  <!-- Seiten des Blocks -->
+  <path d="M76 300 L256 384 L256 440 L76 356 Z" fill="#121418"/>
+  <path d="M256 384 L436 300 L436 356 L256 440 Z" fill="#1c1f25"/>
+  <!-- Gelände oben: Berge mit Schnee -->
+  <path d="M76 300 L130 250 L170 214 L206 176 L238 196 L282 126 L318 168 L352 150 L392 212 L436 300 L256 384 Z" fill="#d9dee6"/>
+  <path d="M76 300 L130 250 L176 262 L214 238 L256 268 L300 246 L344 270 L392 252 L436 300 L256 384 Z" fill="#9aa3b0"/>
+  <path d="M206 176 L238 196 L226 226 L196 214 Z M282 126 L318 168 L300 196 L270 170 Z" fill="#6c7482"/>
+  <!-- eigene Route -->
+  <path d="M290 150 C 300 200, 250 215, 262 250 S 220 300, 236 340" fill="none" stroke="#e3262b" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="236" cy="340" r="15" fill="#2f7bff" stroke="#fff" stroke-width="6"/>
+</svg>
